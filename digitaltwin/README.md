@@ -23,7 +23,7 @@ export DRJIT_LIBLLVM_PATH=/path/to/libLLVM-14.so   # only if drjit cannot auto-l
 
 ## Run
 
-From inside `denali_public/`:
+From inside `denali/`:
 
 ```bash
 python -m digitaltwin --object 7 --size 8inch --location 19

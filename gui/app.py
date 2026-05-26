@@ -1,7 +1,7 @@
 """Dash web app for the DENALI live-inference GUI.
 
 Reads the 3x3 SPAD captures and tracking-camera RGB frames from
-``denali_public/denali-data/data/``, runs the 1D-CNN inference heads
+``denali/denali-data/data/``, runs the 1D-CNN inference heads
 in ``gui/checkpoints/``, and projects the predictions onto the scene
 image using the camera calibration in ``calibration.py``.
 """
@@ -46,7 +46,7 @@ SCENE_BY_ID: dict[str, dict] = {s["id"]: s for s in MAN["scenes"]}
 # Tag1 ground-truth positions ship inside the manifest (frame index -> [x, y, z]).
 TAG1_POSITIONS: dict[str, list[float]] = MAN["tag1_positions"]
 
-# Resolved at startup by `main()` -> `<denali_public>/denali-data/data/` (or --data-dir).
+# Resolved at startup by `main()` -> `<denali>/denali-data/data/` (or --data-dir).
 DATA_ROOT: Path = Path()
 
 

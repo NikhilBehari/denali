@@ -19,8 +19,8 @@ python -m gui --host 0.0.0.0 --port 8080           # bind on all interfaces
 python -m gui --data-dir /alt/path/to/data         # override data directory
 ```
 
-Run from inside `denali_public/`. By default the app reads the captures
-from `denali_public/denali-data/data/`; override with `--data-dir`.
+Run from inside `denali/`. By default the app reads the captures
+from `denali/denali-data/data/`; override with `--data-dir`.
 
 ## Layout
 

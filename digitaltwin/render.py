@@ -1,6 +1,6 @@
 """Command-line entry point for the digital-twin renderer.
 
-Run from inside ``denali_public/``:
+Run from inside ``denali/``:
 
     python -m digitaltwin --object 7 --size 8inch --location 19
     python -m digitaltwin --object A --size 4inch --location 50 --output-dir custom/
@@ -8,7 +8,7 @@ Run from inside ``denali_public/``:
 For a given (object, size, location) this:
 
     1. loads the captured tracking-RGB frame and the centre-pixel SPAD
-       histogram from ``denali_public/denali-data/data/``;
+       histogram from ``denali/denali-data/data/``;
     2. re-renders the scene in Mitsuba, returning the simulated tracking
        RGB and a transient-NLOS capture cube;
     3. subtracts the no-object background transient and writes the five
