@@ -81,7 +81,7 @@ python capture_spad_nlos.py object=circle_8inch_3x3_lighton
 python capture_spad_nlos.py object=test                # dry run, no validation
 ```
 
-Captures land in `logs/<YYYY-MM-DD>/<HH-MM-SS>/<object>_NLOSdata.pkl`.
+Captures are written to `logs/<YYYY-MM-DD>/<HH-MM-SS>/<object>_NLOSdata.pkl`.
 
 ## Layout
 

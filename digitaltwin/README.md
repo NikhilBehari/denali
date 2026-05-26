@@ -30,11 +30,9 @@ python -m digitaltwin --object 7 --size 8inch --location 19
 python -m digitaltwin --object A --size 4inch --location 50 --output-dir custom/
 ```
 
-The data directory defaults to `../denali-data/data/` (the layout that
-the public dataset archive expands into); override with `--data-dir`.
-Outputs default to
-`digitaltwin/outputs/<object>_<size>_<location>/`; override with
-`--output-dir`.
+The data directory defaults to `../denali-data/data/`; override with
+`--data-dir`. Outputs default to `digitaltwin/outputs/<object>_<size>_<location>/`;
+override with `--output-dir`.
 
 Each render produces five PNGs and two `.npy` histogram traces:
 

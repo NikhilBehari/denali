@@ -34,11 +34,11 @@ the same base dataset.
 
 `obj_by_object` and `size_by_size` are ill-posed (the test labels are
 unseen at training time) and are reported as `n/a` in the supplement; no
-checkpoint is bundled.
+checkpoint is shipped for them.
 
 All 15 experiments use the 1D CNN classifier / regressor from
 [`main_table`](../main_table/) (`MediumConv1DNet` / `MediumConv1DNetReg`).
-Each bundled checkpoint carries its own training-set normalization
+Each checkpoint carries its own training-set normalization
 statistics (`train_mean`, `train_std`); evaluation applies `log1p`
 followed by z-score with those statistics so test inputs match the
 distribution the model trained on.
@@ -50,7 +50,7 @@ pip install -r requirements.txt
 ```
 
 Both families read from the shared `../saved_dataset/` built by
-`main_table.scripts.build_dataset` (the held-out variants are bundled
+`main_table.scripts.build_dataset` (held-out variants are included
 alongside the base 30 objects). Override the parent directory with
 `$DENALI_HELDOUT_DATASETS` or pass `held_out_root=` to the API.
 

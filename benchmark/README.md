@@ -20,17 +20,17 @@ benchmark/
 ├── main_table/                       Sec. 4 main benchmark table
 │   ├── __init__.py / cells.py / models.py / data.py / loaders.py
 │   ├── evaluate.py / training.py / train.py / metrics.py
-│   ├── checkpoints/                  12 .pth, bundled
+│   ├── checkpoints/                  12 trained models (.pth)
 │   ├── requirements.txt / README.md
 │   └── scripts/                      list_cells, eval, train_cell, build_dataset
 ├── generalization/                   Sec. 7 supplement experiments
 │   ├── __init__.py / experiments.py / loaders.py / splits.py / evaluate.py
 │   ├── models.py
-│   ├── checkpoints/                  5 held-out .pth, bundled
-│   ├── split_checkpoints/            10 split .pth + preprocessing manifest
+│   ├── checkpoints/                  5 held-out trained models (.pth)
+│   ├── split_checkpoints/            10 split-variant models + preprocessing manifest
 │   ├── requirements.txt / README.md
 │   └── scripts/                      eval
-└── saved_dataset/                    base 3x3 dataset (joblib + .npy)
+└── saved_dataset/                    pre-extracted 3x3 dataset
 ```
 
 `tag1_positions.json` lives in the shared [`assets/`](../assets/) folder

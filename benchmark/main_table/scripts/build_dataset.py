@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Build the joblib + .npy bundle from the raw NLOS captures.
+"""Build the saved dataset from the raw NLOS captures.
 
-The bundle is the on-disk format `main_table` and `generalization` both
-read from. It includes every capture under ``--data-dir`` (base objects
-and held-out variants alike); each consumer applies its own object
-filter at query time.
+The saved dataset is the on-disk format `main_table` and `generalization`
+both read from. It includes every capture under ``--data-dir`` (base
+objects and held-out variants alike); each consumer applies its own
+object filter at query time.
 """
 from __future__ import annotations
 
@@ -24,7 +24,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--data-dir", required=True, type=Path,
                    help="Path to the raw captures folder (contains *_NLOSdata subdirs).")
     p.add_argument("--output-dir", required=True, type=Path,
-                   help="Destination for the joblib + .npy bundle.")
+                   help="Destination for the saved dataset.")
     return p.parse_args()
 
 
@@ -39,7 +39,7 @@ def main() -> int:
     print(f"[build] read {len(ds)} captures across {len(set(ds.objects))} unique objects", flush=True)
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    print(f"[build] writing joblib + .npy bundle to {args.output_dir}", flush=True)
+    print(f"[build] writing saved dataset to {args.output_dir}", flush=True)
     ds.save_to_directory(args.output_dir)
     print("[build] done.", flush=True)
     return 0
